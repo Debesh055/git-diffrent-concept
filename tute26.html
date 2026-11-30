@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>powerFit GYM</title>
+</head>
+<link rel="stylesheet" href="css/Debesh.css">
+<style>
+    body{
+        color:white;
+        margin: 0px;
+        padding: 0px;
+        background: url(https://img.freepik.com/free-photo/dumbbells-floor-gym-ai-generative_123827-23743.jpg ) no-repeat center/cover;
+        height: 670px;  
+    }
+    .left{
+        /* border: 2px solid rgb(22, 21, 21); */
+        display:inline-block;
+        position: absolute;
+        top: 15px;
+        left: 22px;
+
+    }
+    .left img{
+        width: 150px;
+        height: 79px;
+    }
+    .left div{
+        text-align: center;
+    }
+    .mid{
+        /* border: 2px solid rgba(195, 229, 4, 0.971); */
+        display: block;
+        width: 50%;
+        margin: 12px auto;  
+    }
+    .right{
+        /* border: 3px solid rgb(18, 216, 164); */
+        display:inline-block;
+        position: absolute;
+        top: 22px;
+        right: 22px;
+    }
+    .btn{
+       
+        margin: 4PX 3PX;
+        border-radius: 10px;
+        color: white;
+        background-color: rgb(67, 48, 212);
+        padding: 0PX 9px;
+        font-size: 18PX;
+         cursor: pointer; 
+    }
+   
+    .navbar{
+        display: inline-block;
+        font-size: 20px;
+    }
+    .navbar li {
+        display: inline-block;
+    }
+    .navbar li a
+    {
+        color: white;
+        text-decoration: none;
+        padding: 12px 13px;
+    }
+    .navbar li a:hover,.navbar li a.active
+    {
+        color: rgb(248, 7, 7);
+    }
+    .contaner{
+        /* border: 2px solid orange; */
+        margin: 45px 60px;
+        padding: 60px;
+        border-radius: 10px;
+        width: 35%;
+        color: yellow;
+    }
+    .formgroup input{
+        text-align: center;
+        display: block;
+        margin: 10px auto;
+        padding:6px;
+        width: 280px;
+        font-size: 20px;
+        border-radius: 10px;
+
+    }
+    .formgroup contaner{
+        text-align: center; 
+
+    }
+    .contaner button{
+        display: block;
+        width: 39%;
+        margin: auto;   
+    }
+</style>
+<body>
+    <header class="header">
+        <!-- left for logo -->
+        <div class="left">
+           <img src="https://i.pinimg.com/originals/cf/78/c9/cf78c96172bb2c979dd49e88dde4ad22.gif" alt="">
+        <div>
+                POWERFIT GYM
+        </div>
+        </div>
+        <div class="mid">
+           <ul class="navbar">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Classes</a></li>
+            <li><a href="#">Events</a></li>
+            <li><a href="#">Fitness Calculator</a></li>
+            <li><a href="#">Contact us</a></li>
+           </ul>
+        </div>
+         <!-- right for button -->
+        <div class="right">
+           <button class="btn">Call us now</button>
+           <button class="btn">Email us</button>
+        </div>
+        <div class="contaner">
+            <h1>Join The Best Gym of kolkata Now</h1>
+            <form action="noaction.php">
+                <div class="formgroup">
+                    <input type="text"name="" placeholder="enter your Name">
+                </div>
+                <div class="formgroup">
+                    <input type="text"name="" placeholder="enter your Age">
+                </div>
+                <div class="formgroup">
+                    <input type="text"name="" placeholder="enter your Gender">
+                </div>
+                <div class="formgroup">
+                    <input type="text"name="" placeholder="enter your Locality">
+                </div>
+                <button class="btn">Submit</button>  
+            </form>
+            
+        </div>
+    </header>
+</body>
+</html>
